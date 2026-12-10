@@ -1,0 +1,14 @@
+# Never publish charts or audio
+*.mid
+*.midi
+*.chart
+*.bin
+*.ogg
+*.mogg
+*.fsb
+*.stsg
+*.opus
+*.mp3
+*.wav
+__pycache__/
+.claude/
