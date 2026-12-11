@@ -1,0 +1,8 @@
+{
+  "name": "stagetour-paths",
+  "account_id": "2ab3942d8182a559bbdd71bb3a8985a2",
+  "compatibility_date": "2026-12-08",
+  "assets": { "directory": "." },
+  "routes": [{ "pattern": "st.rhythmmoth.lol", "custom_domain": true }],
+  "workers_dev": false
+}

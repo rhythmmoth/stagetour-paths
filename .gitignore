@@ -12,3 +12,4 @@
 *.wav
 __pycache__/
 .claude/
+.wrangler/
